@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+.amplify/
+tsconfig.tsbuildinfo
+
+# Local DB
+*.db
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
